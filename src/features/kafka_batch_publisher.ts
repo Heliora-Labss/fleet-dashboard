@@ -16,3 +16,5 @@ export class KafkaBatchPublisherPolicy {
     return record.score >= this.threshold;
   }
 }
+
+# review follow-up: addressed naming nits
